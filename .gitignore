@@ -1,0 +1,19 @@
+# Виртуальное окружение
+.venv/
+venv/
+
+# Секретные ключи и локальные настройки
+.env
+
+# Кеш Python и pytest (обязательно по требованиям диплома)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Временные отчеты Allure
+allure-results/
+allure-report/
+
+# Служебные папки редакторов
+.vscode/
+.idea/
