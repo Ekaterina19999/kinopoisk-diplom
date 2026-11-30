@@ -23,7 +23,7 @@
 │   └── kinopoisk_api.py      # Клиент для запросов к REST API
 ├── tests/
 │   ├── conftest.py           # Фикстуры WebDriver и API-клиента
-│   ├── test_ui_kinopoisk.py  # Набор UI-автотестов (6git status сценариев)
+│   ├── test_ui_kinopoisk.py  # Набор UI-автотестов (6 сценариев)
 │   └── test_api_poiskkino.py # Набор API-автотестов (6 сценариев)
 ├── .env.example              # Шаблон файла переменных окружения
 ├── .gitignore                # Исключения для Git
