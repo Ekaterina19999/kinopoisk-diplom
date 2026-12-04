@@ -2,7 +2,7 @@ import allure
 import pytest
 from api.kinopoisk_api import KinopoiskApiClient
 
-
+@pytest.mark.api
 @allure.feature("API Тестирование ПоискКино")
 class TestPoiskKinoAPI:
 

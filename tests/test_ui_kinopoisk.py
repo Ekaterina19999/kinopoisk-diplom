@@ -5,7 +5,7 @@ from pages.main_page import MainPage
 from pages.movie_page import MoviePage
 from pages.catalog_page import CatalogPage
 
-
+@pytest.mark.ui
 @allure.feature("UI Тестирование Кинопоиска")
 class TestKinopoiskUI:
 

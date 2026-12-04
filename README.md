@@ -68,16 +68,16 @@
 
 * **Запуск только UI-тестов:**
   ```bash
-  pytest -v tests/test_ui_kinopoisk.py
+  pytest -m ui
   ```
 
 * **Запуск только API-тестов:**
   ```bash
-  pytest -v tests/test_api_poiskkino.py
+  pytest -m api
   ```
 
 * **Запуск тестов с формированием данных для отчета Allure:**
   ```bash
-  pytest -v --alluredir=allure-results
+  pytest -v --alluredir=allure-results --clean-alluredir
   allure serve allure-results
   ```
