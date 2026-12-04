@@ -81,4 +81,3 @@
   pytest -v --alluredir=allure-results
   allure serve allure-results
   ```
-'@ | Out-File -FilePath README.md -Encoding utf8
